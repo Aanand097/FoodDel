@@ -1,0 +1,6 @@
+# Default owners for everything in the repo
+* @fooddel/core-team
+
+apps/mobile/ @fooddel/mobile-team
+apps/admin/  @fooddel/web-team
+supabase/    @fooddel/backend-team

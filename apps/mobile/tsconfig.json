@@ -1,0 +1,22 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@fooddel/ui": ["../../packages/ui/src"],
+      "@fooddel/api": ["../../packages/api/src"],
+      "@fooddel/hooks": ["../../packages/hooks/src"],
+      "@fooddel/services": ["../../packages/services/src"],
+      "@fooddel/utils": ["../../packages/utils/src"],
+      "@fooddel/constants": ["../../packages/constants/src"],
+      "@fooddel/types": ["../../packages/types/src"],
+      "@fooddel/theme": ["../../packages/theme/src"],
+      "@fooddel/database": ["../../packages/database/src"],
+      "@fooddel/validation": ["../../packages/validation/src"]
+    }
+  },
+  "include": ["src", "app.json", "expo-env.d.ts"],
+  "exclude": ["node_modules"]
+}

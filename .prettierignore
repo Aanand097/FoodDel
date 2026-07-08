@@ -1,0 +1,10 @@
+node_modules
+dist
+.next
+.expo
+.turbo
+web-build
+coverage
+pnpm-lock.yaml
+*.md
+!README.md

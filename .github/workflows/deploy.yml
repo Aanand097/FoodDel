@@ -1,0 +1,32 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy-admin:
+    name: Deploy Admin (Vercel)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy to Vercel
+        run: echo "TODO: vercel --prod (requires VERCEL_TOKEN secret)"
+
+  deploy-mobile:
+    name: Deploy Mobile (EAS Update)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: EAS Update
+        run: echo "TODO: eas update --branch production (requires EXPO_TOKEN secret)"
+
+  deploy-supabase:
+    name: Deploy Supabase (migrations + functions)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push DB migrations
+        run: echo "TODO: supabase db push (requires SUPABASE_ACCESS_TOKEN secret)"
+      - name: Deploy Edge Functions
+        run: echo "TODO: supabase functions deploy"

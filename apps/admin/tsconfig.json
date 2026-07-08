@@ -1,0 +1,27 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "plugins": [{ "name": "next" }],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@fooddel/ui": ["../../packages/ui/src"],
+      "@fooddel/api": ["../../packages/api/src"],
+      "@fooddel/hooks": ["../../packages/hooks/src"],
+      "@fooddel/services": ["../../packages/services/src"],
+      "@fooddel/utils": ["../../packages/utils/src"],
+      "@fooddel/constants": ["../../packages/constants/src"],
+      "@fooddel/types": ["../../packages/types/src"],
+      "@fooddel/theme": ["../../packages/theme/src"],
+      "@fooddel/database": ["../../packages/database/src"],
+      "@fooddel/validation": ["../../packages/validation/src"]
+    },
+    "jsx": "preserve",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "allowJs": true,
+    "incremental": true
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
